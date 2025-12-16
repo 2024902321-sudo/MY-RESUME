@@ -1,0 +1,259 @@
+/* ===== GLOBAL ===== */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #fdf6f0;
+  margin: 0;
+  padding: 0;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+/* ===== BANNER ===== */
+.banner {
+  width: 100%;
+  overflow: hidden;
+  background: linear-gradient(90deg, #ffb6c1, #e75480); 
+  text-align: center;
+  padding: 0; 
+}
+
+.banner-img {
+  width: 100%;       
+  height: auto;
+  display: block;  
+  object-fit: cover;
+ 
+}
+
+.banner img:hover {
+  transform: scale(1.02); /* effect hover halus */
+}
+
+
+/* ===== NAVIGATION ===== */
+.nav {
+  width: 100%;
+  background-color: #ffb6c1;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.nav a {
+  display: inline-block;
+  padding: 12px 20px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  background-color: #ff69b4;
+  border-radius: 8px;
+  transform: translateY(-2px);
+}
+
+/* ===== MAIN CONTENT ===== */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 30px auto;
+  background-color: #fff;
+  padding: 20px 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.container h1 {
+  text-align: center;
+  color: #A94064;
+  margin-bottom: 30px;
+}
+
+/* ===== ABOUT CONTENT FLEX ===== */
+.about-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.about-image {
+  flex: 1 1 300px;
+  text-align: center;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.about-image img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+}
+
+.about-text {
+  flex: 2 1 400px;
+}
+
+.about-text h3 {
+  color: #e74c3c;
+  margin-top: 15px;
+}
+
+.about-text p {
+  line-height: 1.6;
+  color: #555;
+}
+
+/* ===== DATA TABLE ===== */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  border: 1px solid #bdc3c7;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.data-table td {
+  padding: 10px;
+}
+
+.data-table tr:nth-child(even) {
+  background-color: #ecf0f1;
+}
+
+.data-table td:first-child {
+  font-weight: bold;
+  width: 35%;
+}
+
+/* ===== IMAGES STYLING ===== */
+.img-border {
+  border: 3px solid #A94064;
+  border-radius: 10px;
+}
+
+.img-circle {
+  border-radius: 50%;
+  border: 3px solid #D95D67;
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+}
+
+.gallery-table {
+  margin: auto;
+  border-spacing: 20px;
+  text-align: center;
+}
+
+.gallery-table img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.gallery-table img:hover {
+  transform: scale(1.1);
+}
+/* ===== AUDIO ===== */
+.audio-container {
+  width: 100%;
+  display: flex;
+  justify-content: center; 
+  margin: 20px 0;
+}
+
+.audio-container audio {
+  width: 90%;            
+  max-width: 600px;      
+  border-radius: 15px;          
+  border: 2px solid #e75480;    
+  background-color: #ffe6f0;     
+  box-shadow: 0 6px 12px rgba(231, 84, 128, 0.4); 
+  outline: none;
+  padding: 5px;                  
+}
+
+/* Optional: hover effect */
+.audio-container audio:hover {
+  transform: scale(1.02);
+  transition: transform 0.3s;
+}
+
+
+/* ===== FOOTER ===== */
+.footer {
+  width: 100%;
+  background-color: #820041;
+  color: white;
+  text-align: center;
+  font-size: 12px;
+  padding: 15px 0;
+  margin-top: 30px;
+  box-shadow: 0 -4px 8px rgba(0,0,0,0.1);
+}
+
+
+/* ===== FUN FACTS / QUICK INFO ===== */
+.fun-facts {
+  width: 90%;
+  max-width: 1200px;
+  margin: 30px auto;
+}
+
+.fun-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.card {
+  background-color: #ffe6f0;
+  border: 2px solid #e75480;
+  border-radius: 15px;
+  padding: 20px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(231, 84, 128, 0.3);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card h3 {
+  color: #A94064;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #555;
+  line-height: 1.5;
+}
+
+.card:hover {
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(231, 84, 128, 0.5);
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .fun-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+  .card {
+    width: 80%;
+  }
+}

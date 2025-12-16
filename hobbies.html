@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ain Aqilah - Personal Website</title>
+<link rel="stylesheet" href="style.css">
+<style>
+/* Flex layout untuk Hobbies */
+.hobbies-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.hobby-item {
+  flex: 1 1 250px;
+  text-align: center;
+}
+
+.hobby-item img {
+  width: 100%;
+  max-width: 220px;
+  height: 180px;
+  border: 2px solid #bdc3c7;
+  border-radius: 8px;
+  object-fit: cover;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+
+.hobby-item img:hover {
+  transform: scale(1.05);
+}
+</style>
+</head>
+<body>
+<!-- ===== BANNER ===== -->
+<div class="banner">
+  <img src="image/imagesbanner.jpg" class="banner-img" alt="Ain Aqilah Personal Website">
+</div>
+</table>
+
+<!-- ===== NAVIGATION ===== -->
+<table class="nav">
+  <tr>
+    <td><a href="index.html">Home</a></td>
+    <td><a href="about.html">About Me</a></td>
+    <td><a href="education.html">Education</a></td>
+    <td><a href="family.html">Family</a></td>
+    <td><a href="hobbies.html">Hobbies</a></td>
+    <td><a href="gallery.html">Gallery</a></td>
+    <td><a href="thought.html">Thoughts</a></td>
+  </tr>
+</table>
+
+<!-- ===== MAIN CONTENT ===== -->
+<div class="container">
+  <h1 style="text-align:center; color:#A94064;">My Hobbies</h1>
+
+  <div class="hobbies-grid">
+    <div class="hobby-item">
+      <h3>Music</h3>
+      <img src="image/imagesguitar.jpg" alt="Music">
+    </div>
+
+    <div class="hobby-item">
+      <h3>Jogging</h3>
+      <img src="image/imagesreading.jpg" alt="Jogging">
+    </div>
+
+    <div class="hobby-item">
+      <h3>Hiking</h3>
+      <img src="image/imageshiking.jpg" alt="Hiking">
+    </div>
+
+    <div class="hobby-item">
+      <h3>Running Tournaments</h3>
+      <img src="image/running.jpg" alt="Running">
+    </div>
+
+    <div class="hobby-item">
+      <h3>Eating</h3>
+      <img src="image/pavlova.jpg" alt="Eating">
+    </div>
+
+    <div class="hobby-item">
+      <h3>Taking Picture</h3>
+      <img src="image/star.jpg" alt="Taking Picture">
+    </div>
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<table class="footer">
+  <tr>
+    <td>
+      <b>Disclaimer:</b> This website is created for IML254 assignment purposes only.<br>
+      Recommended Browser: Chrome, Firefox | Resolution: 1024x768 and above<br>
+      © 2024 Ain Aqilah
+    </td>
+  </tr>
+</table>
+
+</body>
+</html>
+
